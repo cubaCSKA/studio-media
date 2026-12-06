@@ -1,0 +1,53 @@
+{
+ "id": "2026-11-29-193326-histreels_content",
+ "channel_dir": "histreels_content",
+ "topics": [
+  {
+   "id": "bounty",
+   "category": "Mutiny on the Bounty",
+   "query": "HMS Bounty Bligh"
+  },
+  {
+   "id": "taiping",
+   "category": "Taiping Rebellion",
+   "query": "Hong Xiuquan"
+  },
+  {
+   "id": "isandlwana",
+   "category": "Battle of Isandlwana",
+   "query": "Zulu War 1879"
+  },
+  {
+   "id": "boxer",
+   "category": "Boxer Rebellion",
+   "query": "Siege of the Legations Peking"
+  },
+  {
+   "id": "lawrence",
+   "category": "T. E. Lawrence",
+   "query": "Arab Revolt 1916"
+  },
+  {
+   "id": "bolivar",
+   "category": "Simón Bolívar",
+   "query": "Battle of Boyacá"
+  },
+  {
+   "id": "tupac",
+   "category": "Túpac Amaru II",
+   "query": "Túpac Amaru rebellion"
+  },
+  {
+   "id": "nat",
+   "category": "Nat Turner",
+   "query": "Nat Turner's Rebellion"
+  },
+  {
+   "id": "luther",
+   "category": "Diet of Worms",
+   "query": "Martin Luther 1521"
+  }
+ ],
+ "limit": 24,
+ "requested_at": "2026-11-29T19:33:26+00:00"
+}

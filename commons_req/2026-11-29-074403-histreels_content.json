@@ -1,0 +1,68 @@
+{
+ "id": "2026-11-29-074403-histreels_content",
+ "channel_dir": "histreels_content",
+ "topics": [
+  {
+   "id": "spartak",
+   "category": "Spartacus",
+   "query": "Spartacus slave revolt"
+  },
+  {
+   "id": "tupac",
+   "category": "Túpac Amaru II",
+   "query": "Tupac Amaru rebellion"
+  },
+  {
+   "id": "toussaint",
+   "category": "Toussaint Louverture",
+   "query": "Haitian Revolution Toussaint"
+  },
+  {
+   "id": "bolivar",
+   "category": "Crossing of the Andes by Simón Bolívar",
+   "query": "Bolívar Andes 1819"
+  },
+  {
+   "id": "rizal",
+   "category": "José Rizal",
+   "query": "Rizal execution 1896"
+  },
+  {
+   "id": "pugachev",
+   "category": "Yemelyan Pugachev",
+   "query": "Pugachev rebellion"
+  },
+  {
+   "id": "garibaldi",
+   "category": "Expedition of the Thousand",
+   "query": "Garibaldi Thousand 1860"
+  },
+  {
+   "id": "hannibal",
+   "category": "Hannibal",
+   "query": "Hannibal Alps elephants"
+  },
+  {
+   "id": "liliuokalani",
+   "category": "Overthrow of the Hawaiian Kingdom",
+   "query": "Liliuokalani 1893"
+  },
+  {
+   "id": "turner",
+   "category": "Nat Turner",
+   "query": "Nat Turner rebellion"
+  },
+  {
+   "id": "kosciuszko",
+   "category": "Kościuszko Uprising",
+   "query": "Kosciuszko 1794"
+  },
+  {
+   "id": "taiping",
+   "category": "Taiping Rebellion",
+   "query": "Taiping Hong Xiuquan"
+  }
+ ],
+ "limit": 24,
+ "requested_at": "2026-11-29T07:44:03+00:00"
+}

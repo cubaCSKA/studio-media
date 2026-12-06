@@ -1,0 +1,63 @@
+{
+ "id": "2026-11-30-073429-histreels_content",
+ "channel_dir": "histreels_content",
+ "topics": [
+  {
+   "id": "gordon",
+   "category": "Charles George Gordon",
+   "query": "Gordon Khartoum 1885"
+  },
+  {
+   "id": "princip",
+   "category": "Gavrilo Princip",
+   "query": "Assassination of Archduke Franz Ferdinand"
+  },
+  {
+   "id": "maxim",
+   "category": "Maximilian I of Mexico",
+   "query": "Execution of Maximilian"
+  },
+  {
+   "id": "madero",
+   "category": "Francisco I. Madero",
+   "query": "Madero Mexican Revolution 1911"
+  },
+  {
+   "id": "taiping",
+   "category": "Taiping Rebellion",
+   "query": "Taiping Heavenly Kingdom"
+  },
+  {
+   "id": "guevara",
+   "category": "Che Guevara",
+   "query": "Che Guevara Bolivia 1967"
+  },
+  {
+   "id": "mandela",
+   "category": "Nelson Mandela Robben Island",
+   "query": "Mandela prison"
+  },
+  {
+   "id": "degaulle",
+   "category": "Charles de Gaulle 1940",
+   "query": "de Gaulle London Free French"
+  },
+  {
+   "id": "mosaddegh",
+   "category": "Mohammad Mosaddegh",
+   "query": "Mosaddegh 1953 coup"
+  },
+  {
+   "id": "sunyat",
+   "category": "Sun Yat-sen",
+   "query": "Xinhai Revolution Sun Yat-sen"
+  },
+  {
+   "id": "ataturk",
+   "category": "Mustafa Kemal Atatürk Gallipoli",
+   "query": "Ataturk Dardanelles 1915"
+  }
+ ],
+ "limit": 24,
+ "requested_at": "2026-11-30T07:34:29+00:00"
+}
